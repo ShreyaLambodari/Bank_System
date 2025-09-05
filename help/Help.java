@@ -1,8 +1,8 @@
-package bank_system.help;
+package help;
 
 import javax.swing.JOptionPane;
 
-import bank_system.src.*;
+import src.*;
 
 public class Help {
     public Help(){

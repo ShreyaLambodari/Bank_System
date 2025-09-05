@@ -1,4 +1,4 @@
-package bank_system.forgot_password;
+package forgot_password;
 import java.awt.Color;
 import java.awt.Cursor;
 import java.awt.Graphics;

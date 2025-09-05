@@ -1,11 +1,11 @@
 
-package bank_system.login;
-import bank_system.forgot_password.*;
-import bank_system.signup.*;
-import bank_system.signup2.*;
-import bank_system.signup3.*;
-import bank_system.transaction.*;
-import bank_system.src.*;
+package login;
+import forgot_password.*;
+import signup.*;
+import signup2.*;
+import signup3.*;
+import transaction.*;
+import src.*;
 
 import java.sql.*;
 import java.awt.Color;
@@ -174,9 +174,6 @@ public void actionPerformed(ActionEvent ae) {
         }
     }
 }
-
-
-
 
     public static void main(String[] args){
         try {

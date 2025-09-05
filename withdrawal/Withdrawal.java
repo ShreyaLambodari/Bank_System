@@ -1,10 +1,8 @@
-package bank_system.withdrawal;
-
-    
+package withdrawal;
 import javax.swing.*;
 
-import bank_system.transaction.*;
-import bank_system.src.*;
+import transaction.*;
+import src.*;
 
 import java.awt.*;
 import java.awt.event.*;

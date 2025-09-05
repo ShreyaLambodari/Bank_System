@@ -1,8 +1,8 @@
-package bank_system.signup3;
-import bank_system.signup.*;
-import bank_system.signup2.*;
-import bank_system.transaction.*;
-import bank_system.src.*;
+package signup3;
+import signup.*;
+import signup2.*;
+import transaction.*;
+import src.*;
 
 import javax.swing.*;
 import java.awt.*;

@@ -1,11 +1,11 @@
-package bank_system.balance;
+package balance;
 
 import java.awt.Image;
 import java.net.URL;
 import javax.swing.*;
 
-import bank_system.transaction.*;
-import bank_system.src.Connection_.*;
+import transaction.*;
+import src.Connection_.*;
 
 import java.awt.*;
 import java.awt.event.*;

@@ -1,4 +1,4 @@
-package bank_system.mini_statement;
+package mini_statement;
 
 public class Mini_Statement {
     

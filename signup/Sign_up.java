@@ -1,6 +1,6 @@
-package bank_system.signup;
-import bank_system.signup2.*;
-import bank_system.src.Connection_;
+package signup;
+import signup2.*;
+import src.Connection_;
 
 import java.awt.Color;
 import java.awt.Font;

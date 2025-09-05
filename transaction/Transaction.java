@@ -1,9 +1,9 @@
-package bank_system.transaction;
-import bank_system.src.*;
-import bank_system.deposit.*;
-import bank_system.fast_cash.*;
-import bank_system.help.*;
-import bank_system.withdrawal.*;
+package transaction;
+import src.*;
+import deposit.*;
+import fast_cash.*;
+import help.*;
+import withdrawal.*;
 
 import javax.swing.*;
 import java.awt.*;
