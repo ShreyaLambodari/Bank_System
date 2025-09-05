@@ -30,7 +30,7 @@ A GUI-based Bank Management System developed in Java using Swing for user interf
 
 -> JDBC Connectivity with CRUD Operations
 
--> EXception Handling
+-> Exception Handling
 
 -> Input validations
 
