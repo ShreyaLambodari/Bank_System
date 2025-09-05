@@ -1,0 +1,77 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Deposit",
+            "request": "launch",
+            "mainClass": "bank_system.deposit.Deposit",
+            "projectName": "bank_sys_project_874608c8"
+        },
+        {
+            "type": "java",
+            "name": "Fast_Cash",
+            "request": "launch",
+            "mainClass": "bank_system.fast_cash.Fast_Cash",
+            "projectName": "bank_sys_project_874608c8"
+        },
+        {
+            "type": "java",
+            "name": "Forgot_Password",
+            "request": "launch",
+            "mainClass": "bank_system.forgot_password.Forgot_Password",
+            "projectName": "bank_sys_project_874608c8"
+        },
+        {
+            "type": "java",
+            "name": "Login",
+            "request": "launch",
+            "mainClass": "bank_system.login.Login",
+            "projectName": "bank_sys_project_874608c8"
+        },
+        {
+            "type": "java",
+            "name": "Sign_up",
+            "request": "launch",
+            "mainClass": "bank_system.signup.Sign_up",
+            "projectName": "bank_sys_project_874608c8"
+        },
+        {
+            "type": "java",
+            "name": "Sign_up2",
+            "request": "launch",
+            "mainClass": "bank_system.signup2.Sign_up2",
+            "projectName": "bank_sys_project_874608c8"
+        },
+        {
+            "type": "java",
+            "name": "Sign_up3",
+            "request": "launch",
+            "mainClass": "bank_system.signup3.Sign_up3",
+            "projectName": "bank_sys_project_874608c8"
+        },
+        {
+            "type": "java",
+            "name": "Transaction",
+            "request": "launch",
+            "mainClass": "bank_system.transaction.Transaction",
+            "projectName": "bank_sys_project_874608c8"
+        },
+        {
+            "type": "java",
+            "name": "Withdrawal",
+            "request": "launch",
+            "mainClass": "bank_system.withdrawal.Withdrawal",
+            "projectName": "bank_sys_project_874608c8"
+        }
+    ]
+}
