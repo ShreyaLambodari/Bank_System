@@ -92,4 +92,7 @@ Handling basic business logic (e.g., balance check before withdrawal)
 ✅ GUI enhancements and custom themes
 
 
+## 👩‍💻 Author  
+- **Shreya Lambodari** – [GitHub](https://github.com/ShreyaLambodari) | [LinkedIn](https://www.linkedin.com/in/shreya-lambodari)
+
 
